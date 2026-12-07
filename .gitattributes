@@ -1,0 +1,2 @@
+# Preserve exact AEB Norma 43 binary byte layout (CRLF / ISO-8859-1 / BOM test fixtures)
+*.n43 binary
